@@ -1,0 +1,21 @@
+{
+  "gpu-local": {
+    "url": "http://127.0.0.1:8188",
+    "tunnel": null,
+    "note": "Local ComfyUI instance"
+  },
+  "gpu-lan": {
+    "url": "http://192.168.1.50:8188",
+    "tunnel": null,
+    "note": "Direct LAN GPU worker"
+  },
+  "gpu-tunnel": {
+    "url": "http://127.0.0.1:18188",
+    "tunnel": {
+      "ssh": "gpu-box",
+      "local": 18188,
+      "remote": 8188
+    },
+    "note": "Remote 127.0.0.1-only ComfyUI accessed via automatic SSH LocalForward"
+  }
+}
